@@ -1,43 +1,23 @@
 // Data laporan keuangan Masjid Baiturrahman Panjunan
-// Dibuat otomatis pada: 26 Juni 2026 pukul 06.58
+// Dibuat otomatis pada: 26 Juni 2026 pukul 15.16
 // Jangan edit file ini secara manual — generate ulang dari aplikasi
 
 const LAPORAN_DATA = {
   "masjid": "Takmir Masjid Baiturrahman Panjunan",
-  "alamat": "Dsn. Panjuanan, Ds. Tasikmadu, Kec. Paang, Kab. Tuban",
-  "periode": "Juni 2026",
+  "alamat": "Dsn. Panjuanan, Ds. Tasikmadu, Kec. Palang, Kab. Tuban",
+  "periode": "Minggu 4 Juni 2026",
   "bulan": "Juni",
-  "minggu": "",
+  "minggu": "4",
   "tahun": "2026",
-  "diperbarui": "26 Juni 2026 pukul 06.58",
-  "saldoAwal": 0,
-  "totalMasuk": 32191500,
+  "diperbarui": "26 Juni 2026 pukul 15.16",
+  "saldoAwal": 29811500,
+  "totalMasuk": 3334000,
   "totalKeluar": 4022000,
-  "saldoAkhir": 28169500,
+  "saldoAkhir": 29123500,
   "transaksi": [
     {
-      "tanggal": "2026-06-17",
-      "keterangan": "Sisa Saldo Kas Umum per 17 Juni",
-      "masuk": 12907000,
-      "keluar": 0,
-      "saldo": 12907000
-    },
-    {
-      "tanggal": "2026-06-17",
-      "keterangan": "Sisa Saldo Kas Pembangunan Per 17 Juni",
-      "masuk": 16136500,
-      "keluar": 0,
-      "saldo": 29043500
-    },
-    {
-      "tanggal": "2026-06-19",
-      "keterangan": "Infak Jumat",
-      "masuk": 768000,
-      "keluar": 0,
-      "saldo": 29811500
-    },
-    {
       "tanggal": "2026-06-21",
+      "minggu": 4,
       "keterangan": "Pembayaran Wifi",
       "masuk": 0,
       "keluar": 150000,
@@ -45,13 +25,15 @@ const LAPORAN_DATA = {
     },
     {
       "tanggal": "2026-06-23",
-      "keterangan": "Pembelianan Lampu LED 150 Watt",
+      "minggu": 4,
+      "keterangan": "Pembelian Lampu LED 150 Watt",
       "masuk": 0,
       "keluar": 625000,
       "saldo": 29036500
     },
     {
       "tanggal": "2026-06-25",
+      "minggu": 4,
       "keterangan": "Konsumsi Ngaji",
       "masuk": 0,
       "keluar": 120000,
@@ -59,6 +41,7 @@ const LAPORAN_DATA = {
     },
     {
       "tanggal": "2026-06-25",
+      "minggu": 4,
       "keterangan": "Pemasangan CCTV",
       "masuk": 0,
       "keluar": 3100000,
@@ -66,6 +49,7 @@ const LAPORAN_DATA = {
     },
     {
       "tanggal": "2026-06-25",
+      "minggu": 4,
       "keterangan": "Rokok Teknisi Wifi",
       "masuk": 0,
       "keluar": 27000,
@@ -73,10 +57,19 @@ const LAPORAN_DATA = {
     },
     {
       "tanggal": "2026-06-25",
+      "minggu": 4,
       "keterangan": "Infak Malam Jumat Wage",
       "masuk": 2380000,
       "keluar": 0,
       "saldo": 28169500
+    },
+    {
+      "tanggal": "2026-06-26",
+      "minggu": 4,
+      "keterangan": "Kotak Amal Jum'at",
+      "masuk": 954000,
+      "keluar": 0,
+      "saldo": 29123500
     }
   ]
 };

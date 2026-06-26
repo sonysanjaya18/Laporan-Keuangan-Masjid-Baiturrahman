@@ -204,9 +204,11 @@ function tampilkan() {
     const tgl = new Date(r.tanggal);
     const rBln = BULAN_LIST[tgl.getMonth()];
     const rThn = tgl.getFullYear().toString();
-    // Minggu dari data (asumsi minggu sudah ada di data asal, tapi di data.js kita hanya punya tanggal)
-    // Hitung minggu dari tanggal: hari ke-1~7=1, 8~14=2, 15~21=3, 22~28=4, >28=5
-    const rMgg = Math.min(5, Math.ceil(tgl.getDate() / 7)).toString();
+    // Gunakan field minggu dari data (sudah benar dari app utama)
+    // Fallback ke perhitungan kalender jika data lama tidak punya field minggu
+    const rMgg = r.minggu
+      ? r.minggu.toString()
+      : Math.min(5, Math.ceil(tgl.getDate() / 7)).toString();
     return (
       (!selBln || rBln === selBln) &&
       (!selMgg || rMgg === selMgg) &&
@@ -267,7 +269,7 @@ function tampilkan() {
     <div class="sum-card full">
       <div class="sum-label">⭐ Saldo Akhir Periode</div>
       <div class="sum-val gold big">${fmtRp(saldoAkhir)}</div>
-      <div class="sum-sub">Saldo awal periode ini: ${fmtRp(saldoAwal)}</div>
+      <div class="sum-sub">Saldo Kas Sebelumnya: ${fmtRp(saldoAwal)}</div>
     </div>
   </div>`;
 
@@ -276,7 +278,7 @@ function tampilkan() {
   <div class="sect-head">📄 Rincian Transaksi <span style="font-size:11px;font-weight:400;color:var(--text3);margin-left:4px">${rows.length} transaksi</span></div>
   <div class="trx-list">
     <div class="saldo-awal-row">
-      <div class="saldo-awal-label">📥 Saldo Awal (dibawa dari periode sebelumnya)</div>
+      <div class="saldo-awal-label">💰 Saldo Kas Sebelumnya</div>
       <div class="saldo-awal-val">${fmtRp(saldoAwal)}</div>
     </div>`;
 
